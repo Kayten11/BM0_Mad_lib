@@ -6,7 +6,7 @@ print("Hi Whats Your Name!")
 Response = input()
 print(f"Hello {Response}")
 print("How was your day Good/Bad")
-Response = input()
+Respprint("Well Goodbye have a good day I Have to get going! Sorry we cant keep taking.")onse = input()
 if (Response == "Bad"):
 	print("Im Sorry About That")
 elif (Response == "Good"):
@@ -25,4 +25,3 @@ if (Log == 3):
 	Response = input()
 pass
 
-print("Well Goodbye have a good day I Have to get going!")
